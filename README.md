@@ -17,11 +17,17 @@
  
 ## 👋 About Me
  
-- 🏛️ Oracle EBS consultant on the national **Cash to Accrual (C2A)** program, working on the **Tahawul Platform** (NCGR)
-- 🔗 I build integrations between Oracle and other systems, such as **Etimad ↔ Tahawul**, **Oracle Retail Cloud (MFCS) ↔ Fusion ERP**, and Talabat and Amazon
-- 🧩 I have delivered **10+ enterprise Oracle projects** in the government and private sectors, for systems used by **40,000+ users**
-- 🎥 I run **[Saudi Techno Solutions](https://www.youtube.com/@SaudiTechnoSolutions)**, a YouTube channel of hands-on Oracle EBS and Fusion tutorials
-- 📍 Riyadh, Saudi Arabia
+I'm an **Oracle Technical & Integration Consultant** based in **Riyadh 🇸🇦**, working with **Oracle E-Business Suite (R12)** and **Oracle Fusion Cloud**.
+ 
+I turn business requirements into reliable Oracle solutions. I write clean **PL/SQL**, extend applications with **OAF**, **VBCS** and **BI Publisher**, and connect Oracle to the outside world with **OIC**, **ORDS** and secure **REST APIs**.
+ 
+```yaml
+current_focus:  Oracle EBS Financials, PL/SQL & enterprise integrations
+specialties:    [Oracle Technical, Integration, HRMS / HCM]
+delivered:      10+ enterprise projects · 40,000+ users
+sharing:        Oracle tutorials on YouTube — Saudi Techno Solutions
+open_to:        Oracle consulting, integration projects, collaboration
+```
  
 ---
  
@@ -37,21 +43,28 @@
  
 ---
  
-## 🧰 Tech Stack
+## 🧰 Skills & Technologies
  
-![Oracle](https://img.shields.io/badge/Oracle_EBS_R12-F80000?style=flat-square&logo=oracle&logoColor=white)
-![Oracle Fusion](https://img.shields.io/badge/Oracle_Fusion_Cloud-C74634?style=flat-square&logo=oracle&logoColor=white)
-![PL/SQL](https://img.shields.io/badge/PL%2FSQL-F80000?style=flat-square&logo=oracle&logoColor=white)
-![OIC](https://img.shields.io/badge/OIC-C74634?style=flat-square&logo=oracle&logoColor=white)
-![ORDS](https://img.shields.io/badge/ORDS-312D2A?style=flat-square&logo=oracle&logoColor=white)
-![APEX](https://img.shields.io/badge/APEX-312D2A?style=flat-square&logo=oracle&logoColor=white)
-![OCI](https://img.shields.io/badge/OCI-F80000?style=flat-square&logo=oracle&logoColor=white)
-![REST](https://img.shields.io/badge/REST_APIs-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+| Category | Technologies |
+|---|---|
+| 🗄️ **PL/SQL** | Packages · Procedures · Functions · Triggers · Cursors · REF Cursors · Collections · Bulk Collect / FORALL · Dynamic SQL · Exception Handling |
+| 📊 **Advanced SQL** | Analytical / Window Functions · Hierarchical Queries · MERGE · CTEs · Pivoting |
+| ⚡ **Performance Tuning** | Explain Plan · Indexing Strategies · Partitioning · Hints · Materialized Views · Tracing & Debugging |
+| 🧱 **Database (Basic DBA)** | Database Links · Schema Management · Sequences · Views |
+| 🏢 **Oracle EBS R12 – Modules** | HRMS (Core HR, Payroll, SSHR, Absence) · Financials (GL, AP, AR) · SCM (PO, INV, iSupplier) · Projects (PA) |
+| 🔧 **Oracle EBS – Technical** | OAF (Controller & VO Extensions) · Oracle Workflow · AME · Forms Personalization · Concurrent Programs · Alerts · FND Load · WebADI · KFF / DFF · Lookups · Fast Formulas · HRMS APIs |
+| ☁️ **Oracle Fusion Cloud – Modules** | HCM · Financials · SCM · PPM |
+| 🧩 **Oracle Fusion – Technical** | Application Composer · Page Composer · Sandboxes · ESS Jobs · Security Console · BPM Approval Workflows |
+| 📥 **Data Loading & Migration** | FBDI · HDL · ADFDI · Data Conversion & Reconciliation · Data Transformation |
+| 📑 **Reporting** | BI Publisher (BIP) · XML Publisher · OTBI · Oracle Reports · Power BI |
+| 🔗 **Integration** | Oracle Integration Cloud (OIC) · SOA Suite (basic) · Error Handling & Monitoring Frameworks |
+| 🌐 **APIs & Security** | ORDS · REST APIs · SOAP Web Services · OAuth 2.0 · JSON · XML |
+| 🛒 **Retail** | Oracle Retail Cloud (MFCS) · RMS |
+| 🎨 **Low-Code & Extensions** | Oracle VBCS · Oracle APEX · Oracle Forms |
+| ☁️ **Cloud** | Oracle Cloud Infrastructure (OCI) · OCI Functions · Microsoft Azure |
+| 💻 **Programming** | Java · Python · JavaScript · Shell Scripting · HTML & CSS |
+| 🛠️ **Tools** | TOAD for Oracle · SQL Developer · JDeveloper · Git · Linux |
+| 📋 **Methodology** | ITIL 4 · Scrum (PSM I) · CRP · SIT · UAT · Go-Live & Post-Production Support |
  
 ---
  
@@ -59,11 +72,11 @@
  
 | Project | Scope |
 |---|---|
-| **MOF – Tahawul (C2A)** | Oracle EBS Financials for government entities; integration between Etimad and Tahawul |
+| **Government Entity – Oracle EBS** | Oracle Technical Consultant: EBS Financials, RICE components, PL/SQL and REST API integrations |
 | **Nahdi – Retail Cloud & ERP** | MFCS integrated with Fusion ERP, Talabat and Amazon through OIC, ORDS and OAuth 2.0 |
 | **FirstFix – Fusion PPM** | FBDI loaders, costing and billing interfaces, cutover conversion scripts |
 | **MBL – EBS iSupplier** | OAF and Forms personalizations, reports, PL/SQL validations |
-| **NGHA – EBS Support** | PL/SQL APIs, workflow and OAF extensions, BI Publisher reports |
+| **Healthcare – EBS Support** | PL/SQL APIs, workflow and OAF extensions, BI Publisher reports |
 | **Naghi Group – HRMS & HCM** | EBS HRMS implementation and migration to Fusion HCM using HDL |
  
 ---
@@ -86,3 +99,4 @@
 <img src="https://komarev.com/ghpvc/?username=mohmmedhdx-cloud&color=C74634&style=flat-square" />
  
 </div>
+ 
